@@ -57,7 +57,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--mag);outline-offset
 <style>
 .hero{background:var(--navy);color:var(--cream);padding:clamp(36px,6vw,80px) max(5vw,18px) clamp(48px,6vw,80px)}
 .hero h1{font-size:clamp(36px,5.4vw,60px);font-weight:500;letter-spacing:-1px;max-width:18ch}
-.lede{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.lede{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:start;margin-bottom:clamp(28px,4vw,48px)}
 .lede p{margin:0;font-size:18px;color:#D6DAE2;max-width:46ch}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:500;font-size:16px;text-decoration:none}
@@ -69,6 +69,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--mag);outline-offset
 .f2{animation:float 12s ease-in-out -4s infinite alternate-reverse}
 @keyframes float{to{transform:translate(6px,-12px)}}
 @media(max-width:760px){.lede{grid-template-columns:minmax(0,1fr)}}
+/* line the headline's cap height up with the first line of the paragraph */
+@media(min-width:761px){.lede h1,.lede p{text-box:trim-start cap alphabetic}}
 </style>
 <section class="hero" id="top">
 <div class="wrap">
