@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sebo Lab · KU Medical Center</title>
+<meta name="description" content="The Sebo Lab at the University of Kansas Medical Center studies how intestinal mitochondria shape whole-body physiology, with a focus on citrulline and hydrogen sulfide.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 72'%3E%3Cpath d='M36 68A32 32 0 0 1 36 4H38V40a4 4 0 0 0 8 0V4H62V40a4 4 0 0 0 8 0V4H84A32 32 0 0 1 84 68H82V32a4 4 0 0 0 -8 0V68H58V32a4 4 0 0 0 -8 0V68Z' fill='%231B2A41' stroke='%231B2A41' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, a working lab that knows what it is asking.
+   IDEA: a fluorescence micrograph plate; the lab's one-line mitochondrion glowing in the field.
+   PICTURE: dark imaging field of scattered mitochondria, two in magenta, a few drifting.
+   COLOUR and TYPE: imaging navy, paper cream, MitoTracker magenta accent; Space Grotesk + IBM Plex Sans.
+   LAYOUT: plate under the headline, then research, approach, PI, papers, join, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#0F1623);--ink:light-dark(#1B2A41,#ECE8DF);--mute:light-dark(#4B5563,#A7B0BD);--line:light-dark(rgba(27,42,65,.14),rgba(236,232,223,.14));--acc:light-dark(#B8284F,#FF7A9A);--card:light-dark(#FFFFFF,#151F30);--navy:#1B2A41;--deep:#0B1320;--cream:#F4F1EA;--mag:#E5446D}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:500;letter-spacing:-.5px}
+h3{font-size:22px;font-weight:500}
+a{color:var(--acc)}a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--navy);color:var(--cream);padding:0 max(5vw,18px)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;min-height:72px;max-width:1180px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;color:var(--cream);text-decoration:none;font:500 22px 'Space Grotesk',sans-serif;letter-spacing:-.3px}
+.brand svg{width:46px;height:28px;flex:none}
+.links{display:flex;flex-wrap:wrap;gap:2px 4px;margin:0;padding:0;list-style:none}
+.links a{display:inline-block;padding:12px 10px;color:var(--cream);text-decoration:none;font-size:15px;opacity:.85}
+.links a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+@media(min-width:900px){.top{position:sticky;top:0;z-index:5}}
+</style>
+<header class="top">
+<nav class="nav" aria-label="Main">
+<a class="brand" href="#top"><svg viewBox="0 0 120 72" aria-hidden="true"><path d="M36 68A32 32 0 0 1 36 4H38V40a4 4 0 0 0 8 0V4H62V40a4 4 0 0 0 8 0V4H84A32 32 0 0 1 84 68H82V32a4 4 0 0 0 -8 0V68H58V32a4 4 0 0 0 -8 0V68Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/></svg>Sebo Lab</a>
+<ul class="links">
+<li><a href="#research">Research</a></li>
+<li><a href="#pi">People</a></li>
+<li><a href="#papers">Publications</a></li>
+<li><a href="#join">Join</a></li>
+</ul>
+</nav>
+</header>
+
+<style>
+.hero{background:var(--navy);color:var(--cream);padding:clamp(36px,6vw,80px) max(5vw,18px) clamp(48px,6vw,80px)}
+.hero h1{font-size:clamp(36px,5.4vw,60px);font-weight:500;letter-spacing:-1px;max-width:18ch}
+.lede{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.lede p{margin:0;font-size:18px;color:#D6DAE2;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:500;font-size:16px;text-decoration:none}
+.btn.p{background:var(--cream);color:var(--navy)}.btn.p:hover{background:#fff}
+.btn.s{border:1.5px solid rgba(244,241,234,.5);color:var(--cream)}.btn.s:hover{border-color:var(--cream)}
+.plate{position:relative;aspect-ratio:1000/440;border-radius:18px;overflow:hidden;background:radial-gradient(70% 90% at 50% 50%,#16233A 0%,var(--deep) 75%);box-shadow:inset 0 0 0 1px rgba(244,241,234,.08)}
+.plate svg{position:absolute;inset:0;width:100%;height:100%}
+.f1{animation:float 9s ease-in-out infinite alternate}
+.f2{animation:float 12s ease-in-out -4s infinite alternate-reverse}
+@keyframes float{to{transform:translate(6px,-12px)}}
+@media(max-width:760px){.lede{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="top">
+<div class="wrap">
+<div class="lede">
+<h1>Mitochondria are metabolite sources and sinks</h1>
+<div>
+<p>Mitochondria are best known for generating energy, but their functions extend far beyond ATP production. Each tissue possesses specialized mitochondrial pathways that contribute to the metabolic environment of the entire body. Our lab investigates how this mitochondrial specialization governs systemic physiology, aging, and disease.</p>
+<div class="cta"><a class="btn p" href="#research">Our research</a><a class="btn s" href="#join">Join the lab</a></div>
+</div>
+</div>
+<div class="plate" role="img" aria-label="Illustration: mitochondria scattered across a dark microscope field">
+<svg viewBox="0 0 1000 440" aria-hidden="true">
+<defs>
+<path id="m" d="M36 68A32 32 0 0 1 36 4H38V40a4 4 0 0 0 8 0V4H62V40a4 4 0 0 0 8 0V4H84A32 32 0 0 1 84 68H82V32a4 4 0 0 0 -8 0V68H58V32a4 4 0 0 0 -8 0V68Z"/>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g fill="none" stroke-linejoin="round" stroke-width="2.5">
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(40 60) rotate(-18) scale(0.9)" stroke="#F4F1EA" opacity=".3"/>
+<g class="f1"><use href="#m" vector-effect="non-scaling-stroke" transform="translate(180 230) rotate(14) scale(1.5)" stroke="#F4F1EA" opacity=".9"/></g>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(360 40) rotate(-6) scale(1.1)" stroke="#F4F1EA" opacity=".5"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(420 250) rotate(-28) scale(0.8)" stroke="#E5446D" opacity=".7"/>
+<g class="f2"><use href="#m" vector-effect="non-scaling-stroke" transform="translate(540 120) rotate(8) scale(1.7)" stroke="#F4F1EA" opacity="1"/></g>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(730 30) rotate(30) scale(0.9)" stroke="#F4F1EA" opacity=".4"/>
+<g class="f1"><use href="#m" vector-effect="non-scaling-stroke" transform="translate(780 250) rotate(-12) scale(1.4)" stroke="#E5446D" opacity="1" filter="url(#glow)"/></g>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(900 130) rotate(22) scale(0.8)" stroke="#F4F1EA" opacity=".35"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(90 360) rotate(-30) scale(0.7)" stroke="#F4F1EA" opacity=".3"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(600 350) rotate(18) scale(0.75)" stroke="#F4F1EA" opacity=".35"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(300 150) rotate(40) scale(0.6)" stroke="#F4F1EA" opacity=".3"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(950 370) rotate(-8) scale(0.9)" stroke="#F4F1EA" opacity=".45"/>
+</g>
+</svg>
+</div>
+</div>
+</section>
+
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 64px;margin-bottom:48px}
+.intro p{margin:0;color:var(--mute);font-size:18px}
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.theme{background:var(--card);border-radius:16px;padding:28px;box-shadow:0 1px 0 var(--line),0 12px 32px -20px rgba(27,42,65,.35)}
+.theme svg{width:64px;height:48px;margin-bottom:18px;color:var(--ink)}
+.theme h3{margin-bottom:10px}
+.theme p{margin:0 0 12px;font-size:16px;color:var(--mute)}
+.theme p:last-child{margin:0}
+.q{color:var(--ink)!important;font-weight:500}
+@media(max-width:900px){.themes{grid-template-columns:minmax(0,1fr)}.intro{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="research">
+<div class="wrap">
+<div class="intro">
+<h2>Research</h2>
+<p>We focus on the intestinal epithelium, whose mitochondria serve as both sources and sinks for a diverse array of metabolites. They produce metabolites such as citrulline, consume nutrients such as glutamine, and detoxify potentially harmful compounds such as hydrogen sulfide. Together, these activities regulate the availability of metabolites to other tissues. We use genetic and pharmacological approaches to understand how these pathways contribute to systemic physiology and how their disruption by drugs or disease affects health.</p>
+</div>
+<div class="themes">
+<article class="theme">
+<svg viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 44V24a6 6 0 0 1 12 0v20M24 44V12a6 6 0 0 1 12 0v32M42 44V20a6 6 0 0 1 12 0v24M2 44h60"/><circle cx="30" cy="22" r="2.5" fill="var(--acc)" stroke="none"/></svg>
+<h3>Intestinal citrulline synthesis</h3>
+<p>Nearly all circulating citrulline is produced by mitochondria in the small intestine. Although the intestine is the principal source of this metabolite, the physiological importance of maintaining its circulating levels remains poorly understood.</p>
+<p class="q">Why does the body depend on the intestine for its supply of citrulline, and what happens when that supply is disrupted?</p>
+</article>
+<article class="theme">
+<svg viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M32 20 16 36M32 20l16 16"/><circle cx="32" cy="17" r="9" fill="var(--acc)" stroke="var(--acc)"/><circle cx="14" cy="38" r="5"/><circle cx="50" cy="38" r="5"/></svg>
+<h3>Microbial hydrogen sulfide</h3>
+<p>Gut microbes produce hydrogen sulfide, a metabolite that can inhibit mitochondrial respiration. Intestinal mitochondria possess a specialized sulfide oxidation pathway that forms a metabolic barrier between the gut microbiome and the rest of the body.</p>
+<p class="q">How does intestinal sulfide metabolism shape local and systemic physiology, and what happens when this pathway fails?</p>
+</article>
+<article class="theme">
+<svg viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-20 26 24)"><rect x="6" y="14" width="40" height="20" rx="10"/><path d="M26 14v20"/></g><path d="M48 30l10-4M50 38l8 2M46 22l8-8" stroke="var(--acc)"/></svg>
+<h3>Drug action in the gut</h3>
+<p>We recently showed that metformin lowers blood glucose by inhibiting mitochondrial complex I in the intestinal epithelium. This discovery highlights how drugs can influence systemic physiology by targeting mitochondrial metabolism in a single tissue.</p>
+<p class="q">How do drugs that perturb intestinal mitochondrial metabolism produce both therapeutic benefits and adverse effects, and can these effects be separated?</p>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.alt{background:light-dark(#EEEAE1,#131C2B)}
+.ap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 64px}
+.ap p{margin:0;font-size:clamp(18px,1.7vw,21px);line-height:1.55}
+.ap ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.ap li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.ap li:last-child{border-bottom:1px solid var(--line)}
+.ap b{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:18px}
+.ap span{color:var(--mute);font-size:16px}
+@media(max-width:900px){.ap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.ap li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.phil{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 64px;padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.phil p{margin:0;font-size:clamp(18px,1.7vw,21px);line-height:1.55}
+@media(max-width:900px){.phil{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="philosophy" style="padding-top:0">
+<div class="wrap phil">
+<h2>Scientific philosophy</h2>
+<p>Our goal is to uncover the causal molecular mechanisms that govern human metabolism. We prioritize biological questions whose answers are of fundamental or clinical significance. We design experiments to distinguish between competing hypotheses and seek understanding that will enable us to predict and manipulate biological outcomes.</p>
+</div>
+</section>
+
+<section class="band alt" id="methods">
+<div class="wrap ap">
+<h2>Methods</h2>
+<p>We use orthogonal genetic tools, including enzymes from other species, to selectively manipulate mitochondrial functions in vivo. We complement these genetic approaches with pharmacological interventions to probe metabolic pathways and elucidate drug mechanisms of action. We integrate computational analyses of large-scale biological datasets to identify specialized mitochondrial functions and uncover metabolic relationships between tissues.</p>
+</div>
+</section>
+
+<style>
+.pi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 64px}
+.pi .role{margin:10px 0 0;color:var(--mute)}
+.head{display:block;width:100%;max-width:320px;height:auto;aspect-ratio:640/751;object-fit:cover;border-radius:16px;margin-bottom:24px;background:#3a3d30}
+.pi p{margin:0 0 16px}
+.facts{display:grid;grid-template-columns:minmax(0,1fr);max-width:560px;gap:24px 40px;margin-top:28px}
+.facts h3{font-size:18px;margin-bottom:10px}
+.facts ul{margin:0;padding:0;list-style:none;font-size:15.5px;color:var(--mute)}
+.facts li{padding:6px 0;border-top:1px solid var(--line)}
+@media(max-width:900px){.pi{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="pi">
+<div class="wrap pi">
+<div>
+<img class="head" src="data:image/webp;base64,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" width="480" height="563" alt="Portrait of Zachary Sebo">
+<h2>Zachary Sebo, PhD</h2>
+<p class="role">Assistant Professor of Geriatric Medicine and of Pharmacology, Toxicology &amp; Therapeutics<br>Member, Landon Center on Aging<br>University of Kansas Medical Center</p>
+</div>
+<div>
+<p>Zach opened the lab at KU Medical Center in 2026. He trained as a postdoctoral fellow with Navdeep Chandel at Northwestern University, working on mitochondrial biology and the mechanism of metformin. His PhD at Yale, with Matthew Rodeheffer, focused on how fat cells form during development and obesity. Before that, he did undergraduate research at the Stowers Institute, the University of Missouri–Kansas City and Mayo Clinic.</p>
+<div class="facts">
+<div><h3>Training</h3><ul><li>Postdoc, Northwestern University, 2020–2026</li><li>PhD, Molecular, Cellular and Developmental Biology, Yale, 2014–2020</li><li>BS, Biology, University of Missouri–Kansas City, 2010–2014</li></ul></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.pubs{list-style:none;margin:32px 0 0;padding:0}
+.pubs li{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:4px 24px;padding:22px 0;border-top:1px solid var(--line)}
+.yr{font:500 18px 'Space Grotesk',sans-serif;color:var(--acc)}
+.pubs h3{font-size:19px;line-height:1.3;margin-bottom:6px}
+.pubs h3 a{color:var(--ink);text-decoration:none}.pubs h3 a:hover{text-decoration:underline}
+.au{margin:0;font-size:15px;color:var(--mute)}.au b{color:var(--ink);font-weight:600}
+.au em{font-style:italic}
+.more{margin-top:28px}
+@media(max-width:560px){.pubs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="papers">
+<div class="wrap">
+<h2>Selected publications</h2>
+<ul class="pubs">
+<li><span class="yr">2026</span><div><h3><a href="https://www.nature.com/articles/s42255-026-01530-y">Metformin inhibits mitochondrial complex I in intestinal epithelium to promote glycemic control</a></h3><p class="au"><b>Sebo ZL</b>, Chakrabarty RP, Grant RA, et al. <em>Nature Metabolism</em></p></div></li>
+<li><span class="yr">2026</span><div><h3><a href="https://doi.org/10.1038/s41586-026-10564-x">Mitochondrial L-2-hydroxyglutarate is a physiological signalling metabolite</a></h3><p class="au">Chakrabarty RP, … <b>Sebo ZL</b>, … Chandel NS. <em>Nature</em></p></div></li>
+<li><span class="yr">2024</span><div><h3><a href="https://doi.org/10.1126/sciadv.ads5466">Metformin targets mitochondrial complex I to lower blood glucose levels</a></h3><p class="au">Reczek CR, Chakrabarty RP, D’Alessandro KB, <b>Sebo ZL</b>, Grant RA, Gao P, Budinger GR, Chandel NS. <em>Science Advances</em></p></div></li>
+</ul>
+<p class="more"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Zachary+Sebo&amp;sort=date">Full list on PubMed</a></p>
+</div>
+</section>
+
+<style>
+.join{background:var(--navy);color:var(--cream)}
+.jg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 64px;align-items:start}
+.join p{margin:0 0 16px;color:#D6DAE2}
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 24px;padding:0;list-style:none}
+.roles li{padding:8px 16px;border-radius:999px;background:rgba(244,241,234,.1);font-size:15px}
+.join a{color:#FF9DB4}
+@media(max-width:900px){.jg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band join" id="join">
+<div class="wrap jg">
+<h2>Join the lab</h2>
+<div>
+<p>We are a new lab, and the people who join now will shape what it becomes. If you are creative, curious and want to grow as a scientist, join us.</p>
+<p>Email Zach at <a href="mailto:zsebo@kumc.edu">zsebo@kumc.edu</a> with a short note about your interests and a CV.</p>
+</div>
+</div>
+</section>
+
+<style>
+.foot{padding:28px max(5vw,18px);border-top:1px solid var(--line)}
+.fg{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;font-size:14px;color:var(--mute)}
+.fg .brand{color:var(--ink);font-size:18px}
+.fg .brand svg{width:38px;height:23px}
+.fg p{margin:0}
+</style>
+<footer class="foot" id="contact">
+<div class="wrap fg">
+<a class="brand" href="#top"><svg viewBox="0 0 120 72" aria-hidden="true"><path d="M36 68A32 32 0 0 1 36 4H38V40a4 4 0 0 0 8 0V4H62V40a4 4 0 0 0 8 0V4H84A32 32 0 0 1 84 68H82V32a4 4 0 0 0 -8 0V68H58V32a4 4 0 0 0 -8 0V68Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/></svg>Sebo Lab</a>
+<p>University of Kansas Medical Center · Kansas City, Kansas · <a href="mailto:zsebo@kumc.edu">zsebo@kumc.edu</a></p>
+<p>© 2026 Sebo Lab</p>
+</div>
+</footer>
+
+</body>
+</html>
